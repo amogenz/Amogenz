@@ -1866,7 +1866,7 @@ export const AMOGENZ_DB_ALFIYAH_FIIL = [
               "والرفع والنصب اجعلن إعرابا || لاسم وفعل نحو لن أهابا",
               "وحذفها للجزم حكم واجبا || كقد رأيت قاضيا ومفتيا"
             ],
-            "correct": "ارفع مضارعا jika yujarrad || min naashibin wa jaazimin katus'ad",
+            "correct": "ارفع مضارعا إذا يجرد || من ناصب وجازم كتسعد",
             "explanation": "Nadzom ini secara jelas memerintahkan merofa'kan mudhari jika kosong dari nashab dan jazm."
           },
           "10": {
@@ -2217,7 +2217,7 @@ export const AMOGENZ_DB_ALFIYAH_FIIL = [
               "وأعربوا مضارعا إن عريا || من نون توكيد مباشر ومن || نون إناث كيرعن من فتن",
               "والاسم منه معرب ومبني || لشبه من الحروف مدني"
             ],
-            "correct": "وأعربوا مضارعا إن عريا || من نون توكيد مباشر ومن || نون إناث كيرعن من ften",
+            "correct": "وأعربوا مضارعا إن عريا || من نون توكيد مباشر ومن || نون إناث كيرعن من فتن",
             "explanation": "Bait ini merinci bahwa mudhari dihukumi mu'rob selama sepi (ariya) dari nun taukid dan nun inats."
           },
           "7": {
@@ -3098,7 +3098,7 @@ export const AMOGENZ_DB_ALFIYAH_FIIL = [
               "وفعل أمر ومضي بنيا || وأعربوا مضارعا إن عريا",
               "والاسم منه معرب ومبني || لشبه من الحروف مدني"
             ],
-            "correct": "وأعربوا مضارعا إن عريا || من نون توكيد مباشر ومن || نون إناث كيرعن من ften",
+            "correct": "وأعربوا مضارعا إن عريا || من نون توكيد مباشر ومن || نون إناث كيرعن من فتن",
             "explanation": "Ibnu Malik merinci syarat kemu'rob-an mudhari dalam bait ini."
           },
           "7": {
@@ -3479,7 +3479,7 @@ export const AMOGENZ_DB_ALFIYAH_FIIL = [
               "والاسم منه معرب ومبني || لشبه من الحروف مدني",
               "وكل حرف مستحق للبنا || والأصل في المبني أن يسكنا"
             ],
-            "correct": "وفعل أمر ومضي بنيا || وأعربوا مضارعا إن عريa",
+            "correct": "وفعل أمر ومضي بنيا || وأعربوا مضارعا إن عريا",
             "explanation": "Bait ini menyatakan bahwa fi'il amr dan madhi (madhiyyin) itu dimabnikan."
           },
           "7": {
@@ -4285,7 +4285,7 @@ export const AMOGENZ_DB_ALFIYAH_FIIL = [
           "12": {
             "question": "apa nadzom/syahidnya lafadz الله itu tandanya menggunakan Dhammah?",
             "options": [
-              "فارفع بضم وانصبن فتح وجر || كسرا كذكر الله عبده يسر",
+              "فارفع بضم وانصبن فتحا وجر || كسرا كذكر الله عبده يسر",
               "والرفع والنصب اجعلن إعرابا || لاسم وفعل نحو لن أهابا",
               "واجزم بتسكين وغير ما ذكر ||  ينوب نحو جا اخو بنى نمر"
             ],
